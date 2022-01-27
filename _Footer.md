@@ -1,1 +1,1 @@
-# Fuss-Stack Developer
+# Full-Stack Developer
