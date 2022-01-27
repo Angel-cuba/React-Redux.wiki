@@ -24,5 +24,5 @@
 ### With at leat one like ![1 like](https://res.cloudinary.com/dqaerysgb/image/upload/v1643314305/School_Project/chrome_q344ig6YPk_qqeiid.png)
 ### More than 1 like![More than 1](https://res.cloudinary.com/dqaerysgb/image/upload/v1643308053/School_Project/chrome_NAycb6tL0o_oeduxx.png)
 
-# User, also, has one individual button to see his own posts and delete them, if wants...
+## User, also, has one individual button to see his own posts and delete them, if wants...
 ![User side](https://res.cloudinary.com/dqaerysgb/image/upload/v1643318986/School_Project/chrome_RXgXYiqeMc_ob5mga.png)
