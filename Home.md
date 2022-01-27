@@ -1,5 +1,5 @@
 # Memories
-### This a SPA(Single Page Application), wich shows **Foot sprints** of user travels.
+### This a SPA(Single Page Application), wich shows traces of user trips.
 
 ## In the first view, the user will have a full amount of amazing places, around the world, and after this could choose a his perfect side to go. 
 ![First view](https://res.cloudinary.com/dqaerysgb/image/upload/v1643306445/School_Project/chrome_ZEESiAbUYp_yw0uus.png)
